@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>He Said We Said: coming soon</title>
+<meta name="claude:search" content="Coming-soon page for He Said We Said, a planned private service that connects victims of the same perpetrator through a confidential advocate. Visitors watch an explainer video, preview the questions the report form will ask, join a waitlist and find contact details. Warm cream and teal design, like a nonprofit launch or waitlist page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FDF3EA,#1d1a24);--card:light-dark(#fff,#2a2633);--ink:light-dark(#2E2A3B,#f3eee8);--mute:light-dark(#625c70,#bdb6c8);--teal:light-dark(#1f7f74,#5cc4b6);--tealbg:light-dark(#dff1ee,#1f3b38);--coral:#E76F51;--line:light-dark(#eadccd,#3d3747)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.1;margin:0 0 12px}
+h2{font-size:clamp(26px,3.6vw,36px)}
+a{color:var(--teal)}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--teal);background:var(--teal);color:#fff;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.o{background:none;color:var(--teal)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.proto{background:#2E2A3B;color:#fff;font-size:14px;text-align:center;padding:6px 12px}
+nav{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .w{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.logo{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin-right:auto;border:0;background:none;cursor:pointer;padding:0}
+.logo span{color:var(--teal)}
+.dd{position:relative}
+.dd>button{border:0;background:none;font-weight:600;cursor:pointer;min-height:44px;padding:0 6px}
+.dd ul{position:absolute;right:0;top:100%;list-style:none;margin:0;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;min-width:200px;box-shadow:0 8px 24px #0002}
+.dd li button{width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:8px;cursor:pointer}
+.dd li button:hover{background:var(--tealbg)}
+.navl{border:0;background:none;font-weight:600;cursor:pointer;min-height:44px;padding:0 6px}
+.exit{background:var(--coral);color:#fff;border-radius:999px;padding:8px 14px;font-weight:600;text-decoration:none;font-size:15px}
+</style>
+
+<nav><div class="w">
+<button class="logo" data-go="home">He Said <span>We</span> Said</button>
+<div class="dd"><button id="gib" aria-expanded="false" aria-controls="gim">Get involved ▾</button>
+<ul id="gim" hidden><li><button data-go="donate">Donate</button></li><li><button data-go="lawyer">Volunteer</button></li><li><button data-go="contact">Contact</button></li></ul></div>
+<button class="navl" data-go="contact">Contact</button>
+<button class="btn" data-go="join">Join the waitlist</button>
+<a class="exit" href="https://weather.com" title="Leaves this site right away">Quick exit</a>
+</div></nav>
+
+<style>
+.hero{padding:44px 0 30px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}.hero h1 span{color:var(--teal)}
+.hero p{font-size:19px;color:var(--mute)}
+video{width:100%;border-radius:16px;display:block;background:#000}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}}
+.band{padding:46px 0}.band.alt{background:var(--card)}
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:s}
+.steps li{background:var(--bg);border-radius:14px;padding:18px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;margin-bottom:10px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:34px}
+.yes li,.no li{margin-bottom:12px}
+.no{list-style:none;padding:0}.no li{background:var(--bg);border-left:5px solid var(--coral);padding:12px 16px;border-radius:0 10px 10px 0}
+.yes{list-style:none;padding:0}.yes li{background:var(--bg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0}
+.help{font-size:15px;color:var(--mute);margin-top:24px}
+</style>
+<main id="v-home">
+<section class="hero"><div class="w">
+<div>
+<h1>Maybe you don't have to stand up alone.</h1>
+<p>He Said We Said privately connects victims of the same person, so they can support each other's case in court.</p>
+<p style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn" data-go="join">Join the waitlist</button><button class="btn o" data-go="preview">See what we'll ask</button></p>
+<p class="hint" style="font-size:15px">Coming soon. We're building this carefully, and we'll let you know when it opens.</p>
+</div>
+<video controls preload="metadata" poster="poster.jpg" src="intro.mp4" aria-label="Video: how He Said We Said works"></video>
+</div></section>
+
+<section class="band alt"><div class="w two">
+<div><h2>The problem</h2>
+<p>Many crimes happen with no witnesses. When a victim accuses someone in court, it often becomes "he said, she said": one person's word against another's.</p>
+<p>But people who harm once often harm again. If other victims of the same person can be found, and are willing to support the case, the victim has a much better chance of being believed.</p></div>
+<div><h2>Why this exists</h2>
+<p>People who were harmed by the same person rarely know about each other. Each one may believe they were the only one, and stay silent.</p>
+<p>He Said We Said gives them a private, careful way to learn they're not alone, and to stand together when they're ready.</p></div>
+</div></section>
+
+<section class="band"><div class="w">
+<h2>How it will work</h2>
+<ol class="steps">
+<li><b>Verify who you are.</b><br>Every user confirms their identity before submitting, so reports come from real people using their real names.</li>
+<li><b>Record what happened.</b><br>Privately enter details about the person and the incident. Your report is encrypted the moment you submit it.</li>
+<li><b>A confidential advocate looks for a match.</b><br>The advocate compares many details, not just a name, and double-checks every possible match. Until then, nothing is shared.</li>
+<li><b>The advocate reaches out.</b><br>Only after a match is confirmed, the advocate contacts you privately. You decide whether to go further.</li>
+<li><b>A lawyer brings you together.</b><br>If a victim steps forward to press charges, their lawyer coordinates with everyone who agrees to take part.</li>
+</ol>
+</div></section>
+
+<style>
+.sec .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:34px;align-items:start}
+.sec ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.sec li{background:var(--tealbg);border-radius:14px;padding:16px}
+.sec li b{display:block;font-family:Poppins,sans-serif;margin-bottom:4px}
+@media(max-width:800px){.sec .w{grid-template-columns:1fr}}
+</style>
+<section class="band alt sec"><div class="w">
+<div><h2>Your safety and privacy come first</h2><p style="color:var(--mute)">Security is our top priority. Every part of He Said We Said is designed so that your information stays private, even in the worst case.</p></div>
+<ul>
+<li><b>Encrypted</b>Your report is encrypted, so even if our systems were ever hacked, the stolen data would be unreadable.</li>
+<li><b>Never browsed</b>No one reads through reports. A confidential advocate looks at details only when a possible match needs review.</li>
+<li><b>Double-checked</b>A confidential advocate checks every possible match twice before anyone is contacted.</li>
+<li><b>Shared only with an advocate</b>Even after a match, nothing goes to the other victim or the public. You're connected only to a confidential advocate.</li>
+</ul>
+</div></section>
+
+<section class="band"><div class="w two">
+<div><h2>Who this is for</h2>
+<ul class="yes"><li><b>Someone who is seeking justice and willing, under the right circumstances, to take action accordingly.</b> You were the victim of a crime and are willing to testify in court, either to support your own case or to support another victim's case against the same person.</li></ul></div>
+<div><h2>Who this is not for</h2>
+<ul class="no">
+<li><b>Anyone looking to publicly shame someone.</b> Everything stays private. You'll only be connected to a confidential advocate, for the purpose of supporting a court case.</li>
+<li><b>Anyone still under the perpetrator's control.</b> If you are still being controlled or manipulated by this person, please focus on your safety first. Come back when you're ready.</li>
+<li><b>Perpetrators looking to see if they've been named.</b> Identity verification and human review are designed to catch you, and trying to find or silence your victims may further incriminate you.</li>
+</ul></div>
+</div></section>
+<style>
+.join{background:var(--teal);color:#fff}.join h2{color:#fff}.join p{color:#e6f5f2}
+.join form{background:var(--card);color:var(--ink);border-radius:18px;padding:22px;max-width:620px}
+.join .hint{color:var(--mute)}
+.tbox{background:#fff;border-radius:18px;padding:16px 18px 6px;max-width:640px}.tbox iframe{display:block;border:0}.tbox .hint{color:#625c70}
+</style>
+<section class="band join" id="join"><div class="w">
+<h2>Be the first to know</h2>
+<p style="max-width:40em">We're building He Said We Said now. Join the waitlist and we'll email you once when it opens. Your answers also help us understand who needs this most.</p>
+<div class="tbox">
+<iframe src="https://tally.so/embed/xVQNE5?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" data-tally-src="https://tally.so/embed/xVQNE5?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="560" frameborder="0" marginheight="0" marginwidth="0" title="Join the He Said We Said waitlist"></iframe>
+<p class="hint">Form not showing? <a href="https://tally.so/r/xVQNE5">Open the sign-up form</a>.</p>
+</div>
+</div></section>
+
+<section class="band alt"><div class="w" style="max-width:780px">
+<h3>Why we believe this works</h3>
+<p style="color:var(--mute)">We've seen what can happen when victims find each other. In cases where the accused is well known, news coverage often brings other victims forward. Together they are heard in ways one person alone often is not, and some of those cases have ended in convictions. He Said We Said aims to bring that same strength in numbers to everyone, quietly and privately.</p>
+</div></section>
+<div class="w"><p class="help">If you are in danger right now, call 911. The National Sexual Assault Hotline is 800-656-4673, and the National Domestic Violence Hotline is 800-799-7233.</p></div>
+</main>
+
+<style>
+.page{padding:40px 0 60px}.panel{background:var(--card);border-radius:18px;padding:26px;max-width:720px;margin:0 auto}
+.panel p{color:var(--mute)}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+input,select,textarea{width:100%;font-size:16px;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 14px}
+.multi fieldset{border:1px solid var(--line);border-radius:12px;padding:6px 14px 12px;margin:12px 0}
+.multi legend{font-weight:700;padding:0 6px}
+.add{border:0;background:none;color:var(--teal);font-weight:600;cursor:pointer;padding:8px 0;min-height:44px}
+.rm{border:0;background:none;color:var(--mute);cursor:pointer;text-decoration:underline;font-size:14px;min-height:36px}
+.entry{border-top:1px dashed var(--line);padding-top:4px;margin-top:8px}.entry:first-of-type{border:0;margin:0}
+.bar{display:flex;gap:6px;margin:0 0 20px}.bar i{flex:1;height:8px;border-radius:4px;background:var(--line)}.bar i.on{background:var(--teal)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:24px;flex-wrap:wrap}
+.hint{font-size:14px;color:var(--mute);margin:4px 0 0}
+.rep{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0;background:var(--bg)}
+.st{font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--tealbg);color:var(--teal)}
+.st.m{background:#fde6df;color:#a8432a}
+.pv{border:0;padding:0;margin:0;min-width:0}.pv h3{margin-top:24px;font-size:20px}.pv small{font-weight:400;color:var(--mute)}.pv input,.pv select,.pv textarea{opacity:.75;cursor:not-allowed}
+.sum dt{font-weight:700;margin-top:10px}.sum dd{margin:0;color:var(--mute)}
+</style>
+<main id="v-preview" class="page" hidden><div class="w"><div class="panel">
+<p class="st" style="display:inline-block">Preview only: nothing can be entered or sent yet</p>
+<h2 style="margin-top:14px">What we'll ask</h2>
+<p>When He Said We Said opens, verified users will privately fill in a report like this. You fill in only what you know, and the more you share, the more reliable a match can be.</p>
+<fieldset disabled class="pv">
+<h3>About the person</h3>
+<div class="row"><div><label>First name</label><input placeholder="First name"></div><div><label>Last name</label><input placeholder="Last name"></div></div>
+<label>Other names or aliases <small>(add as many as you know)</small></label><input placeholder="Nickname or alias">
+<div class="row"><div><label>Phone number</label><input placeholder="(555) 555-0100"></div><div><label>Email addresses <small>(add as many as you know)</small></label><input placeholder="name@example.com"></div></div>
+<h3>Online profiles and vehicle</h3>
+<div class="row"><div><label>X / Twitter handle</label><input placeholder="@username"></div><div><label>Bluesky handle</label><input placeholder="name.bsky.social"></div></div>
+<div class="row"><div><label>Facebook profile link</label><input placeholder="facebook.com/..."></div><div><label>LinkedIn profile link</label><input placeholder="linkedin.com/in/..."></div></div>
+<label>Other profiles (Instagram, TikTok and others)</label><input placeholder="Link or username">
+<div class="row"><div><label>License plate number</label><input placeholder="ABC 1234"></div><div><label>License plate state</label><input placeholder="State"></div></div>
+<h3>Where they lived and worked <small>(add as many as you know)</small></h3>
+<div class="row"><div><label>Address, or city and state</label><input placeholder="City, State"></div><div><label>From (year)</label><input placeholder="2019"></div><div><label>To (year)</label><input placeholder="2022"></div></div>
+<div class="row"><div><label>Occupation or employer</label><input placeholder="Job or company"></div><div><label>From (year)</label><input placeholder="2019"></div><div><label>To (year)</label><input placeholder="2022"></div></div>
+<h3>What happened</h3>
+<div class="row"><div><label>Crime</label><select><option>Choose one</option></select></div><div><label>Date</label><input placeholder="Month, day, year"></div><div><label>City and state where it happened</label><input placeholder="City, State"></div></div>
+<label>Notes</label><textarea placeholder="Whatever you're comfortable sharing"></textarea>
+<h3>How you'd like to help</h3>
+<label>Your role</label><select><option>I would file charges, as the lead</option><option>I would only testify in court</option><option>I would only testify in another setting</option></select>
+</fieldset>
+<p class="hint" style="margin-top:18px">Everything you enter will be encrypted, seen only by a confidential advocate if a possible match comes up, and never shared with anyone else without your agreement.</p>
+<div class="nav2"><button class="btn o" data-go="home">Back</button><button class="btn" data-go="join">Join the waitlist</button></div>
+</div></div></main>
+
+<main id="v-contact" class="page" hidden><div class="w"><div class="panel">
+<h2>Contact us</h2>
+<p>Questions, partnership ideas, or press? We'd like to hear from you.</p>
+<p style="font-family:Poppins,sans-serif;font-size:22px;color:var(--ink)"><a href="mailto:contact@hesaidwesaid.com">contact@hesaidwesaid.com</a></p>
+<p class="hint">Please don't send details about a crime by email. Email isn't private enough for that. When we launch, our secure report form will be the safe place for those details.</p>
+<p class="hint">If you are in danger right now, call 911.</p>
+</div></div></main>
+
+<main id="v-donate" class="page" hidden><div class="w"><div class="panel">
+<h2>Pledge your support</h2>
+<p>We aren't accepting donations yet. Instead, you can pledge an amount now. Once 1,000 people have signed up with interest, we'll contact you to fulfill your pledge.</p>
+<p>Your gift will pay for identity verification, confidential advocates and secure technology that keeps victims' information private.</p>
+<div class="tbox" style="margin-top:16px;padding:16px 0 0">
+<iframe src="https://tally.so/embed/YjOzNq?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" data-tally-src="https://tally.so/embed/YjOzNq?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Pledge a donation to He Said We Said"></iframe>
+<p class="hint">Form not showing? <a href="https://tally.so/r/YjOzNq">Open the form</a>.</p></div>
+</div></div></main>
+<main id="v-lawyer" class="page" hidden><div class="w"><div class="panel">
+<h2>Volunteer</h2>
+<p>He Said We Said will need many kinds of help: lawyers to coordinate cases, confidential advocates, and people with skills in technology, design, writing and outreach. If you'd like to help, tell us a little about yourself.</p>
+<div class="tbox" style="margin-top:16px;padding:16px 0 0">
+<iframe src="https://tally.so/embed/2jkbee?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" data-tally-src="https://tally.so/embed/2jkbee?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Volunteer with He Said We Said"></iframe>
+<p class="hint">Form not showing? <a href="https://tally.so/r/2jkbee">Open the form</a>.</p></div>
+</div></div></main>
+
+<footer class="w" style="padding:24px 18px;font-size:14px;color:var(--mute)">© He Said We Said · <button class="navl" data-go="contact" style="min-height:0;font-weight:400;color:var(--teal)">Contact us</button></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const VIEWS=['home','preview','contact','donate','lawyer'];
+function show(v){VIEWS.forEach(x=>$('v-'+x).hidden=x!==v);$('gim').hidden=true;$('gib').setAttribute('aria-expanded','false')}
+function go(v){
+  if(v==='join'){show('home');$('join').scrollIntoView({behavior:'smooth'});return}
+  show(v);scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
+  if(e.target.closest('#gib')){const h=!$('gim').hidden;$('gim').hidden=h;$('gib').setAttribute('aria-expanded',!h);return}
+  if(!e.target.closest('.dd')){$('gim').hidden=true;$('gib').setAttribute('aria-expanded','false')}
+});
+show('home');
+}
+</script>
+<script src="https://tally.so/widgets/embed.js" onload="window.Tally&&Tally.loadEmbeds()"></script>
+</body>
+</html>
